@@ -1,7 +1,7 @@
 (defsystem "schema-protocol-arrow"
   :version "0.1.2"
   :description "Arrow schema emit/parse + table↔objects for schema-protocol"
-  :author "egao1980"
+  :author "Nikolai Matiushev"
   :license "MIT"
   :depends-on ("schema-protocol" "arrow-protocol" "closer-mop")
   :serial t
